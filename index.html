@@ -585,7 +585,7 @@ function addMsg(role, html, cat, sources, doSpeak){
   if(role==='ai'&&doSpeak!==false&&agentOn){
     var t=html.replace(/<[^>]+>/g,'').replace(/This is general legal[^\n]*/g,'').trim();
     setAS('🔊 Speaking...','WakeelAI is explaining');
-    speakText(t,function(){ if(agentOn) setTimeout(startAgentListen,700); });
+    /* spoken once by the voice agent below */
   }
 }
 
@@ -1075,6 +1075,208 @@ function dress(){
   });
 }
 new MutationObserver(dress).observe(dlg,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+})();
+</script>
+<style>
+[dir=rtl] .mb,[dir=rtl] .wk-dlg,[dir=rtl] .wk-hub,[dir=rtl] .wk-sos,[dir=rtl] .wk-tools{font-family:'Noto Nastaliq Urdu',serif;line-height:2.2}
+.mb,.wk-dlg textarea,.wk-dlg input[type=text],#inp,.wk-ask input{unicode-bidi:plaintext;text-align:start}
+</style>
+<script>
+(function(){
+var S=`In danger now?|خطرے میں ہیں؟
+Police 15|پولیس 15
+Rescue 1122|ریسکیو 1122
+Cybercrime 1799|سائبر کرائم 1799
+Leave site quickly|فوراً سائٹ چھوڑیں
+Your city (to find nearby lawyers)|اپنا شہر چنیں
+Peshawar|پشاور
+Islamabad|اسلام آباد
+Rawalpindi|راولپنڈی
+Lahore|لاہور
+Karachi|کراچی
+Quetta|کوئٹہ
+Multan|ملتان
+Faisalabad|فیصل آباد
+Abbottabad|ایبٹ آباد
+Mardan|مردان
+Swat|سوات
+Explain more simply|آسان الفاظ میں سمجھائیں
+Write my complaint|میری درخواست لکھیں
+What happens next?|آگے کیا ہوگا؟
+Their side|دوسرے فریق کا مؤقف
+Questions for a lawyer|وکیل سے پوچھنے کے سوال
+Save my case file|کیس فائل محفوظ کریں
+Share|شیئر کریں
+Show me the law|قانون دکھائیں
+Call|کال کریں
+WhatsApp|واٹس ایپ
+Featured|نمایاں
+My case roadmap|میرے کیس کا راستہ
+Tick each step as you finish it.|ہر مکمل قدم پر نشان لگائیں۔
+Describe your problem to make a new roadmap|نیا راستہ بنانے کے لیے مسئلہ لکھیں
+Make roadmap|راستہ بنائیں
+Working|کام جاری ہے
+Try again|دوبارہ کوشش کریں
+Inheritance estimate|وراثت کا اندازہ
+Sunni Hanafi shares for spouse, parents, sons and daughters only. Debts and will are paid first. Siblings, grandchildren and Shia rules change the result, so confirm with a lawyer.|صرف سنی حنفی حصے: شوہر یا بیوی، والدین، بیٹے اور بیٹیاں۔ پہلے قرض اور وصیت ادا ہوتی ہے۔ بہن بھائی، پوتے پوتیاں یا فقہ جعفریہ ہو تو نتیجہ بدل جاتا ہے، وکیل سے تصدیق کریں۔
+No surviving spouse|شوہر یا بیوی حیات نہیں
+Husband survives|شوہر حیات ہے
+Wife or wives survive|بیوی حیات ہے
+Number of sons|بیٹوں کی تعداد
+Number of daughters|بیٹیوں کی تعداد
+Father alive|والد حیات ہیں
+Mother alive|والدہ حیات ہیں
+Total estate in rupees, after debts (optional)|قرض کے بعد کل ترکہ، روپے (اختیاری)
+Calculate|حساب کریں
+Husband:|شوہر:
+Wives together:|بیوی (بیویاں):
+Mother:|والدہ:
+Father:|والد:
+Daughters together:|تمام بیٹیاں:
+Each son:|ہر بیٹا:
+Each daughter:|ہر بیٹی:
+Remainder (other relatives, ask a lawyer):|باقی (دیگر رشتہ دار، وکیل سے پوچھیں):
+Find police station or court|تھانہ یا عدالت تلاش کریں
+Opens Google Maps. Call ahead to confirm it covers your area.|گوگل میپ کھلے گا۔ پہلے فون کر کے تصدیق کریں۔
+Police station|تھانہ
+Family court|فیملی کورٹ
+District and sessions court|ضلع و سیشن عدالت
+Labour court|لیبر کورٹ
+NCCIA cybercrime office|سائبر کرائم دفتر
+Family safety|خاندانی تحفظ
+Sends your location through WhatsApp to someone you trust.|اپنی لوکیشن کسی قابلِ اعتماد شخص کو واٹس ایپ کریں۔
+Share my location|میری لوکیشن بھیجیں
+Disguise this screen|اسکرین چھپائیں
+Double tap the list to return.|واپس آنے کے لیے فہرست پر دو بار دبائیں۔
+Send my case to lawyers|کیس وکلاء کو بھیجیں
+Lawyers see only your summary and city. Do not write names or addresses. Keep the code you get.|وکلاء صرف خلاصہ اور شہر دیکھتے ہیں۔ نام یا پتہ نہ لکھیں۔ ملنے والا کوڈ سنبھال کر رکھیں۔
+What happened and what help you want|کیا ہوا اور کیسی مدد چاہیے
+I agree, send it|میں متفق ہوں، بھیج دیں
+family|خاندانی
+property|جائیداد
+criminal|فوجداری
+cyber|سائبر
+labor|مزدور
+business|کاروبار
+Lawyer offers|وکلاء کی پیشکشیں
+Enter your case code.|اپنا کیس کوڈ لکھیں۔
+Check offers|پیشکشیں دیکھیں
+No offers yet. Check again later.|ابھی کوئی پیشکش نہیں۔ بعد میں دیکھیں۔
+Rate after you have spoken|بات کرنے کے بعد درجہ دیں
+Read the official text|سرکاری متن پڑھیں
+Check the Act yourself. AI can be wrong.|قانون خود دیکھیں۔ اے آئی غلط ہو سکتا ہے۔
+Pakistan Code (official)|پاکستان کوڈ (سرکاری)`;
+S+='\n'+`📄 Legal Docs|📄 قانونی دستاویزات
+👨‍⚖️ Lawyer Portal|👨‍⚖️ وکیل پورٹل
+Criminal|فوجداری
+Family|خاندانی
+Property|جائیداد
+Cybercrime|سائبر کرائم
+Labor|مزدور
+Business|کاروبار
+Advocate|وکیل
+Family Law Attorney / Family Court Advocate|فیملی وکیل
+Forum|کہاں جائیں
+Local Family Court (West Pakistan Family Courts Act 1964)|مقامی فیملی کورٹ
+Do Now|ابھی کریں
+Collect Nikahnama, CNICs, and any evidence of abuse or maintenance neglect.|نکاح نامہ، شناختی کارڈ اور زیادتی یا خرچہ نہ دینے کے ثبوت جمع کریں۔
+Need a legal document? Click here →|قانونی دستاویز چاہیے؟ یہاں دبائیں ←`;
+S+='\n'+`Criminal Defense Lawyer|فوجداری وکیل
+Local Police Station (Thana) for FIR · Sessions Court for bail|ایف آئی آر کے لیے تھانہ، ضمانت کے لیے سیشن کورٹ
+Note exact date, time, and witnesses. Do not delete any evidence.|تاریخ، وقت اور گواہ لکھیں۔ کوئی ثبوت نہ مٹائیں۔
+Civil Litigator / Rent and Property Lawyer|جائیداد اور کرایہ کے وکیل
+Rent Tribunal for tenancy · Civil Court or Revenue Office for land|کرایہ کے لیے رینٹ ٹریبونل، زمین کے لیے سول کورٹ یا محکمہ مال
+Gather Rent Agreement, Fard-e-Malkiat, or sale deeds before seeing a lawyer.|وکیل سے پہلے کرایہ نامہ، فرد ملکیت یا رجسٹری جمع کریں۔
+Cybercrime Specialist / Criminal Defense Advocate|سائبر کرائم وکیل
+National Cyber Crime Investigation Agency (NCCIA), helpline 1799|نیشنل سائبر کرائم انویسٹی گیشن ایجنسی، ہیلپ لائن 1799
+Do NOT delete messages. Screenshot all evidence — chats, profile links, phone numbers.|پیغامات نہ مٹائیں۔ چیٹ، پروفائل اور نمبر کے اسکرین شاٹ لیں۔
+Labor and Employment Lawyer|لیبر وکیل
+District Labour Department (free) · Labour Court for formal cases|ضلعی محکمہ محنت (مفت)، باقاعدہ کیس کے لیے لیبر کورٹ
+Gather employment contract, salary slips, and all written communications.|ملازمت کا معاہدہ، تنخواہ کی رسیدیں اور تحریری پیغامات جمع کریں۔
+Corporate / Commercial Lawyer|کاروباری وکیل
+SECP for company matters · Civil Court for contracts · Police for criminal fraud|کمپنی کے لیے ایس ای سی پی، معاہدے کے لیے سول کورٹ، فراڈ کے لیے پولیس
+Collect all written agreements, payment records, and communications.|تمام معاہدے، ادائیگی کا ریکارڈ اور پیغامات جمع کریں۔
+Upload photo or PDF|تصویر یا PDF لگائیں`;
+S+='\n'+`No answer came back. Check your internet and send your question again.|جواب نہیں آیا۔ انٹرنیٹ چیک کریں اور سوال دوبارہ بھیجیں۔`;
+var M=new Map(S.split('\n').map(x=>x.split('|')));
+function tr(v){v=v.replace(/This is general legal information for guidance\. Please consult a qualified advocate for your specific case\./,'یہ عمومی قانونی معلومات ہیں۔ اپنے کیس کے لیے وکیل سے مشورہ کریں۔').replace(/Recommended Lawyers in Pakistan/i,'تجویز کردہ وکلاء').replace('✔ Verified','✔ تصدیق شدہ');var k=v.trim();if(M.has(k))return v.replace(k,M.get(k));for(var [a,b] of M)if(a.endsWith(':')&&k.startsWith(a))return v.replace(a,b);return v}
+function swap(o,key,get,set){
+  var v=get();if(o[key]&&v!==o[key].ur)o[key]=null;
+  if(L==='ur'){var n=tr(v);if(n!==v){o[key]={en:v,ur:n};set(n)}}
+  else if(o[key]){set(o[key].en);o[key]=null}
+}
+function run(){
+  msgs.dir=L==='ur'?'rtl':'ltr';
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+  while(n=w.nextNode()){
+    var p=n.parentElement;
+    if(p.closest('script,style,textarea,.msg.user,.wk-entry,.wk-step'))continue;
+    /* options without a value would submit the translated word */
+    if(p.tagName==='OPTION'&&!p.hasAttribute('value'))p.value=p.textContent;
+    swap(n,'_t',()=>n.nodeValue,v=>n.nodeValue=v);
+  }
+  document.querySelectorAll('[placeholder]').forEach(e=>swap(e,'_p',()=>e.placeholder,v=>e.placeholder=v));
+}
+var wait=0,ob=new MutationObserver(()=>{if(!wait){wait=1;requestAnimationFrame(()=>{wait=0;run()})}});
+ob.observe(document.body,{childList:true,subtree:true});
+var old=setLang;setLang=l=>{old(l);run()};run();
+})();
+</script>
+<script>
+(function(){
+var player=new Audio(),turn=0,talking=false,quiet=0;
+var listen=()=>{if(agentOn&&!busy&&!talking&&!isListen)startAgentListen()};
+function stopSound(){turn++;talking=false;player.pause();if(synth)synth.cancel()}
+var parts=t=>(t.match(/[^.!?۔؟]+[.!?۔؟]*/g)||[t]).reduce((a,s)=>{if(a.length&&(a[a.length-1]+s).length<180)a[a.length-1]+=s;else a.push(s);return a},[]);
+
+speakText=function(txt,cb){
+  stopSound();var me=turn;talking=true;
+  var done=()=>{if(me!==turn)return;talking=false;if(cb)cb()};
+  var clean=String(txt).replace(/<[^>]+>/g,' ').replace(/CATEGORY:.*|[*#_•]/g,'').replace(/This is general legal information[^\n]*/g,'').replace(/\s+/g,' ').trim();
+  if(!clean)return done();
+  var ur=/[\u0600-\u06FF]/.test(clean);
+  var voice=synth&&synth.getVoices().find(v=>v.lang.toLowerCase().startsWith(ur?'ur':'en'));
+  if(ur&&!voice){
+    fetch('/api/index?route=tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:clean})})
+    .then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{if(me!==turn)return;player.src=URL.createObjectURL(b);player.onended=player.onerror=done;return player.play()})
+    .catch(()=>{if(me===turn){setAS('اردو آواز دستیاب نہیں','جواب اسکرین پر پڑھیں');done()}});
+    return;
+  }
+  if(!synth)return done();
+  var list=parts(clean);
+  list.forEach((s,i)=>{var u=new SpeechSynthesisUtterance(s);if(voice)u.voice=voice;u.lang=ur?'ur-PK':'en-US';u.rate=.95;if(i===list.length-1)u.onend=u.onerror=done;synth.speak(u)});
+};
+
+var oldAsk=ask;
+ask=function(shown,content){
+  if(!agentOn||busy)return oldAsk(shown,content);
+  stopSound();talking=true;var before=chatLog.length;oldAsk(shown,content);
+  var timer=setInterval(()=>{
+    if(busy)return;clearInterval(timer);talking=false;
+    if(!agentOn)return;
+    var last=chatLog[chatLog.length-1];
+    if(chatLog.length>before&&last.role==='assistant')speakText(last.content,listen);else listen();
+  },300);
+};
+if(rec){
+  var res=rec.onresult,end=rec.onend;
+  rec.onresult=e=>{quiet=0;res(e)};
+  rec.onend=e=>{end(e);if(agentOn)setTimeout(()=>{if(!agentOn||busy||talking||isListen)return;if(++quiet>3){stopAgent();return}listen()},700)};
+}
+var stop=stopAgent;
+stopAgent=function(){stop();stopSound()};
+toggleAgent=function(){
+  if(agentOn)return stopAgent();
+  if(!rec){addMsg('ai',L==='ur'?'اس براؤزر میں آواز کام نہیں کرتی۔ کروم استعمال کریں۔':'Voice does not work in this browser. Please use Chrome.',null,null,false);return}
+  quiet=0;
+  /* phones only allow sound that starts from a tap */
+  player.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';player.play().catch(()=>{});
+  /* the old start waited for a voice list that some phones never send, so start directly */
+  agentOn=true;agentBtn.classList.add('active');agentBtn.textContent=L==='ur'?'⏹ آواز بند کریں':'⏹ Stop Voice Agent';
+  agentBanner.classList.add('on');setAS(L==='ur'?'بول رہا ہے':'Speaking','');
+  var g=L==='ur'?'السلام علیکم! میں وکیل اے آئی ہوں۔ اپنا قانونی مسئلہ بتائیں۔':'Assalam o Alaikum! I am WakeelAI. Please tell me your legal problem.';
+  addMsg('ai',g,null,null,false);speakText(g,listen);
+};
 })();
 </script>
 </body>
